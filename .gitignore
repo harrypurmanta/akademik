@@ -1,0 +1,31 @@
+# === CI4 System ===
+akademik/writable/*
+!/writable/.gitkeep
+
+# === Environment ===
+.env
+video
+akademik/app/Config/App.php
+# === Composer ===
+akademik/vendor/
+
+# === Cache & Logs ===
+akademik/writable/cache/*
+akademik/writable/logs/*
+akademik/writable/debugbar/*
+akademik/writable/session/*
+akademik/writable/uploads/*
+
+# === User Uploads (optional) ===
+akademik/public/uploads/*
+!/public/uploads/.gitkeep
+
+# === OS & Editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# === Test & Temp ===
+*.log
+*.tmp
