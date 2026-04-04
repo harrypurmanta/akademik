@@ -32,7 +32,7 @@ class Jawaban extends BaseController
             }
 
             $data = [
-                'materi' => $this->soalmodel->getjawAllJMateri()->getResult(),
+                'materi' => $this->soalmodel->getAllMateri()->getResult(),
                 'level' => $this->levelmodel->getlevelByMateriId($materi_id)->getResult()
             ];
             return view('admin/jawaban',$data);
@@ -57,7 +57,7 @@ class Jawaban extends BaseController
 			return redirect('/');
 		} else {
             $data = [
-                'materi' => $this->soalmodel->getjawAllJMateri()->getResult(),
+                'materi' => $this->soalmodel->getAllMateri()->getResult(),
                 'level' => $this->soalmodel->getLevelSoal()->getResult()
             ];
             return view('admin/tambahjawaban',$data);
@@ -80,7 +80,7 @@ class Jawaban extends BaseController
 		} else {
             $data = [
                 'jawaban' => $this->jawabanmodel->getJawabanByid($jawaban_id)->getResult(),
-                'materi' => $this->soalmodel->getjawAllJMateri()->getResult(),
+                'materi' => $this->soalmodel->getAllMateri()->getResult(),
                 'level' => $this->soalmodel->getLevelSoal()->getResult()
             ];
             return view('admin/editjawaban',$data);

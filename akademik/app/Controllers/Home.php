@@ -19,7 +19,7 @@ class Home extends BaseController
 			return redirect('/');
 		} else {
             $data = [
-                'materi' => $this->soalmodel->getjawAllJMateri()->getResult(),
+                'materi' => $this->soalmodel->getAllMateri()->getResult(),
                 'materiSK' => $this->soalmodel->getMateriSK()->getResult(),
             ];
             return view('front/home',$data);

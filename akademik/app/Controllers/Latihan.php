@@ -215,7 +215,7 @@ class Latihan extends BaseController
 
     public function latihanmateri() {
 
-        $materi = $this->soalmodel->getjawAllJMateri()->getResult();
+        $materi = $this->soalmodel->getAllMateri()->getResult();
         if (count($materi)>0) {
             $ret = "";
             foreach ($materi as $key) {

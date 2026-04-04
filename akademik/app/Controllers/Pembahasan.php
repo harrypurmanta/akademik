@@ -28,7 +28,7 @@ class Pembahasan extends BaseController
 			return redirect('/');
 		} else {
             $data = [
-                'materi' => $this->soalmodel->getjawAllJMateri()->getResult()
+                'materi' => $this->soalmodel->getAllMateri()->getResult()
             ];
             return view('front/pembahasan/pembahasan',$data);
         }

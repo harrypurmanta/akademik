@@ -85,7 +85,7 @@ class Soal extends BaseController
         }
         $data = [
             'no_soal' => $this->soalmodel->getNoSoal($materi_id,$level_id)->getResult(),
-            'materi' => $this->soalmodel->getjawAllJMateri()->getResult(),
+            'materi' => $this->soalmodel->getAllMateri()->getResult(),
             'level' => $this->levelmodel->getlevelByMateriId($materi_id)->getResult()
         ];
         return view('admin/tambahsoal',$data);
@@ -99,7 +99,7 @@ class Soal extends BaseController
 		} else {
             $data = [
                 'soal' => $this->soalmodel->getSoalByid($soal_id)->getResult(),
-                'materi' => $this->soalmodel->getjawAllJMateri()->getResult(),
+                'materi' => $this->soalmodel->getAllMateri()->getResult(),
                 'level' => $this->levelmodel->getlevelByMateriId($this->session->materi_id)->getResult(),
                 'jawaban' => $this->jawabanmodel->getJawabanBySoalid($soal_id)->getResult()
             ];

@@ -87,7 +87,7 @@ class Users extends BaseController
         $request = \Config\Services::request();
         $user_id = $request->uri->getSegment(4);
         $data = [
-            'materi' => $this->soalmodel->getjawAllJMateri()->getResult(),
+            'materi' => $this->soalmodel->getAllMateri()->getResult(),
             // 'ps' => $this->soalmodel->get()->getResult(),
         ];
         return view('admin/resetmateri',$data);

@@ -19,7 +19,7 @@ class Materi extends BaseController
 			return redirect('/');
 		} else {
             // $data = [
-            //     'materi' => $this->materimodel->getjawAllJMateri()->getResult(),
+            //     'materi' => $this->materimodel->getAllMateri()->getResult(),
             //     'level' => $this->materimodel->getLevelSoal()->getResult()
             // ];
             return view('admin/materi');

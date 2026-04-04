@@ -24,7 +24,7 @@ class Hasil extends BaseController
            
             $user_id = $this->request->getUri()->getSegment(3);
             $data = [           
-                "materi" => $this->usermodel->getjawAllJMateri()->getResult(),
+                "materi" => $this->usermodel->getAllMateri()->getResult(),
                 "user" => $this->usermodel->getbyUserId($user_id)->getResult(),
                 "user_id" => $user_id
             ];
@@ -35,7 +35,7 @@ class Hasil extends BaseController
 
     public function listmaterilatihan() {
         $user_id = $this->request->getPost('user_id');
-        $materi = $this->usermodel->getjawAllJMateri()->getResult();
+        $materi = $this->usermodel->getAllMateri()->getResult();
         $ret = "";
         foreach ($materi as $key) {
             $ret .= "<div><a target='_blank' href='".base_url() ."/admin/hasil/latihanmateri/$user_id/".$key->materi_id."'>Latihan ".$key->materi_nm."</a></div>";
