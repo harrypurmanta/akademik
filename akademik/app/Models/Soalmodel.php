@@ -48,6 +48,13 @@ class Soalmodel extends Model
                         ->where('status_cd','normal')
                         ->get();
     }
+
+    public function getAllMateri() {
+        return $this->db->table('materi')
+                        ->select('*')
+                        ->where('status_cd','normal')
+                        ->get();
+    }
     
     public function getjawAllJMateri() {
         return $this->db->table('materi')

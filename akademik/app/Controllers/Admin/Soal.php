@@ -32,7 +32,7 @@ class Soal extends BaseController
             }
             
             $data = [
-                'materi' => $this->soalmodel->getjawAllJMateri()->getResult(),
+                'materi' => $this->soalmodel->getAllMateri()->getResult(),
                 'level' => $this->levelmodel->getlevelByMateriId($materi_id)->getResult(),
             ];
             return view('admin/soal',$data);
